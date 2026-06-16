@@ -1,1 +1,1 @@
-# ann
+i have learnt maths behind loss fn ,optim,activation fn ,chain rule of derivatives everything in an ann,so did this practical which is building a neural network from scratch which learns xor logic gate ,defined own sigmoid fn found df(a2)/df(z2) and then updated weights by multiply it with a2 similiar w1 is updated and trained for 50000 epochs to reduce loss fn and get desired output..
